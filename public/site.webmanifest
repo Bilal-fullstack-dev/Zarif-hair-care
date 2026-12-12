@@ -1,0 +1,21 @@
+{
+  "name": "ZARIF | Herbal Hair Care",
+  "short_name": "ZARIF",
+  "description": "ZARIF Herbal Hair Oil (100 ML) and Herbal Spray Shampoo (250 ML).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#30221D",
+  "theme_color": "#30221D",
+  "icons": [
+    {
+      "src": "/favicon-zarif.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
